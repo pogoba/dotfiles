@@ -52,7 +52,7 @@ in
   imports = [
     "${inputs.sops-nix}/modules/home-manager/sops.nix"
     ./gui.nix
-    ./pi
+    # ./pi
     ./calendar.nix
     ./noctalia.nix
     ./editors.nix
