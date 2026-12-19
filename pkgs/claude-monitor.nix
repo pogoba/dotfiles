@@ -6,7 +6,7 @@
 
 python3.pkgs.buildPythonPackage {
   pname = "claude-monitor";
-  version = "4.0.0";
+  version = "4.0.2";
   pyproject = true;
 
   src = claude-monitor-src;
