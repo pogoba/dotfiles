@@ -323,8 +323,8 @@
     "discord-tar": {
       "flake": false,
       "locked": {
-        "lastModified": 1785775501,
-        "narHash": "sha256-H3Cu9+SVct7z7jthlgLy83i7uiZvmTX9jj3BVhw2sGc=",
+        "lastModified": 1797601579,
+        "narHash": "sha256-07ClYzdH5EjWi3srioRX3b/mYS8MSK3LLD6rg6P5Fh4=",
         "type": "tarball",
         "url": "https://discord.com/api/download?format=tar.gz&platform=linux"
       },
@@ -1676,11 +1676,11 @@
     },
     "nixpkgs_9": {
       "locked": {
-        "lastModified": 1786313170,
-        "narHash": "sha256-9BG7OgUWdu0ONDO5X2q6+K4bsuBITkX/3W4nNJu1Ito=",
+        "lastModified": 1797616968,
+        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
         "owner": "Nixos",
         "repo": "nixpkgs",
-        "rev": "fcb8fcd6bf2d0adecae5bd491afaaaf8311b758d",
+        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
         "type": "github"
       },
       "original": {
