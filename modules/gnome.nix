@@ -90,7 +90,6 @@
     evince
     pdfarranger
     xournalpp
-    hexchat
     zoom-us
     element-desktop
     languagetool
@@ -119,7 +118,7 @@
     # flakepkgs.kobo-book-downloader
     ausweisapp
     via # for qmk keyboard flashing
-    zotero # academic paper manager. Useful plugin: https://retorque.re/zotero-better-bibtex/exporting/auto/index.html
+    # zotero # academic paper manager. Useful plugin: https://retorque.re/zotero-better-bibtex/exporting/auto/index.html
 
     inputs.nix-gaming.packages.${pkgs.stdenv.hostPlatform.system}.osu-lazer-bin
 
